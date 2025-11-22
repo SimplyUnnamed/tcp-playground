@@ -1,0 +1,11 @@
+C:\Users\Lars\RiderProjects\TcpTest\Messages\bin\Debug\net9.0\Messages.deps.json
+C:\Users\Lars\RiderProjects\TcpTest\Messages\bin\Debug\net9.0\Messages.dll
+C:\Users\Lars\RiderProjects\TcpTest\Messages\bin\Debug\net9.0\Messages.pdb
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\Messages.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\Messages.AssemblyInfoInputs.cache
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\Messages.AssemblyInfo.cs
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\Messages.csproj.CoreCompileInputs.cache
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\Messages.dll
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\refint\Messages.dll
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\Messages.pdb
+C:\Users\Lars\RiderProjects\TcpTest\Messages\obj\Debug\net9.0\ref\Messages.dll

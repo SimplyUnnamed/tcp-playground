@@ -1,0 +1,8 @@
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\TcpChatClient.exe
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\TcpChatClient.dll
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\TcpChatClient.deps.json
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\TcpChatClient.runtimeconfig.json
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\TcpChatClient.pdb
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\Spectre.Console.dll
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\Messages.dll
+C:\Users\Lars\RiderProjects\TcpTest\TcpChatClient\bin\Release\net9.0\publish\Messages.pdb

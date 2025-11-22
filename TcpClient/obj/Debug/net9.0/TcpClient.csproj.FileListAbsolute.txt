@@ -1,0 +1,15 @@
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\bin\Debug\net9.0\TcpClient.deps.json
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\bin\Debug\net9.0\TcpClient.dll
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\bin\Debug\net9.0\TcpClient.pdb
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\bin\Debug\net9.0\Messages.dll
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\bin\Debug\net9.0\Messages.pdb
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.csproj.AssemblyReference.cache
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.AssemblyInfoInputs.cache
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.AssemblyInfo.cs
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.csproj.CoreCompileInputs.cache
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.csproj.Up2Date
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.dll
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\refint\TcpClient.dll
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\TcpClient.pdb
+C:\Users\Lars\RiderProjects\TcpTest\TcpClient\obj\Debug\net9.0\ref\TcpClient.dll

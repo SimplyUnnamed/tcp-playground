@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AvaloniaProject">
+    <option name="projectPerEditor">
+      <map>
+        <entry key="ChatApplication/App.axaml" value="ChatApplication/ChatApplication.csproj" />
+        <entry key="ChatApplication/Styles.axaml" value="ChatApplication/ChatApplication.csproj" />
+        <entry key="ChatApplication/Styles/ChatStyles.axaml" value="ChatApplication/ChatApplication.csproj" />
+        <entry key="ChatApplication/Views/ChatWindow.axaml" value="ChatApplication/ChatApplication.csproj" />
+        <entry key="ChatApplication/Views/LoginWindow.axaml" value="ChatApplication/ChatApplication.csproj" />
+        <entry key="ChatApplication/Views/MainWindow.axaml" value="ChatApplication/ChatApplication.csproj" />
+      </map>
+    </option>
+  </component>
+</project>

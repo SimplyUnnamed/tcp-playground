@@ -1,0 +1,29 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:vm="using:ChatApplication.ViewModels"
+        mc:Ignorable="d" d:DesignWidth="400" d:DesignHeight="450"
+        Width="400" Height="450"
+        x:Class="ChatApplication.Views.LoginWindow"
+        x:DataType="vm:LoginWindowViewModel"
+        Title="LoginWindow">
+        
+        <Grid VerticalAlignment="Center">
+                <Grid ColumnDefinitions="*, 200, *" RowDefinitions="50, *">
+                        <TextBlock Grid.Row="0" Grid.Column="1">My Chat App!</TextBlock>
+                        <StackPanel Spacing="5" Grid.Column="1" Grid.Row="1">
+                                <StackPanel>
+                                        <Label>Your Name</Label>
+                                        <TextBox Name="UserName" />
+                                </StackPanel>
+                                <StackPanel>
+                                        <Label>Server (Blank for local)</Label>
+                                        <TextBox Name="ServerAddress"></TextBox>
+                                </StackPanel>
+                                <Button Command="{Binding ConnectButtonOnClick}">Connect!</Button>
+                        </StackPanel>
+                </Grid>
+        </Grid>
+  
+</Window>
